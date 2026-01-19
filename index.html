@@ -1,0 +1,1331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eli's Allergen Menus</title>
+
+<!-- iOS Add to Home Screen -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Eli's Menus">
+<meta name="theme-color" content="#1e3a8a">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  background: linear-gradient(180deg, #1e3a8a, #3b82f6, #ffffff);
+  min-height: 100vh;
+  color: #0f172a;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background: rgba(30,58,138,0.95);
+  color: white;
+  padding: 16px;
+  text-align: center;
+}
+
+h1 { margin: 0; font-size: 1.6rem; }
+
+.page {
+  display: none;
+  padding: 16px;
+  max-width: 600px;
+  margin: auto;
+}
+
+#home {
+  display: block;
+}
+
+.page:target {
+  display: block;
+}
+
+.search {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  margin-bottom: 16px;
+  font-size: 1rem;
+}
+
+.restaurant-btn {
+  display: block;
+  padding: 18px;
+  margin-bottom: 12px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #2563eb, #60a5fa);
+  color: white;
+  text-decoration: none;
+  font-size: 1.05rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.back-btn {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: #1e40af;
+  color: white;
+  text-decoration: none;
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+}
+
+footer {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #475569;
+  padding: 24px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Eli's Allergen Menus</h1>
+</header>
+
+<!-- ================= HOME ================= -->
+<section id="home" class="page">
+  <input class="search" id="search" placeholder="Search restaurants…" onkeyup="filterRestaurants()">
+
+  <a href="#mcdonalds" class="restaurant-btn">McDonald's</a>
+  <a href="#chickfila" class="restaurant-btn">Chick-fil-A</a>
+  <a href="#chipotle" class="restaurant-btn">Chipotle</a>
+  <a href="#starbucks" class="restaurant-btn">Starbucks</a>
+  <a href="#subway" class="restaurant-btn">Subway</a>
+  <a href="#canes" class="restaurant-btn">Cane's</a>
+  <a href="#panera" class="restaurant-btn">Panera Bread</a>
+  <a href="#tacobell" class="restaurant-btn">Taco Bell</a>
+  <a href="#wendys" class="restaurant-btn">Wendy's</a>
+  <a href="#burgerking" class="restaurant-btn">Burger King</a>
+  <a href="#kfc" class="restaurant-btn">KFC</a>
+</section>
+
+<!-- ================= RESTAURANT PAGES ================= -->
+
+<section id="mcdonalds" class="page">
+  <a href="#home" class="back-btn">← Back</a>
+
+<div class="card">
+  <h2>McDonald's – Allergen Menu</h2>
+  <p><strong>Allergens:</strong> Peanuts, Wheat, Dairy, Soy, Sesame, Other Nuts, Eggs, Fish</p>
+
+  <style>
+    .table-wrap {
+      overflow-x: auto;
+      margin-bottom: 24px;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+      width: 100%;
+      min-width: 720px; /* forces scroll instead of breaking layout */
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      border: 1px solid #e5e7eb;
+      padding: 8px;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    th {
+      background: #2563eb;
+      color: white;
+      position: sticky;
+      top: 0;
+    }
+
+    td:first-child {
+      text-align: left;
+      font-weight: 500;
+    }
+
+    .hint {
+      font-size: 0.85rem;
+      color: #475569;
+      margin-top: -12px;
+      margin-bottom: 16px;
+    }
+  </style>
+
+  <!-- ===== BREAKFAST ===== -->
+  <h3>Breakfast</h3>
+  <p class="hint">Scroll sideways to see all allergens →</p>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Egg McMuffin</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Sausage McMuffin w/ Egg</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Hotcakes</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Hash Browns</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== BURGERS ===== -->
+  <h3>Burgers & Sandwiches</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Big Mac</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Quarter Pounder w/ Cheese</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Cheeseburger</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Hamburger</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>McChicken</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Filet-O-Fish</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>Yes</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SIDES ===== -->
+  <h3>Sides</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>French Fries</td><td>No</td><td>No*</td><td>No*</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Chicken McNuggets</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== DESSERTS ===== -->
+  <h3>Desserts</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Vanilla Cone</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Oreo McFlurry</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Baked Apple Pie</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <p class="hint">
+    *Ingredients and cross-contact risk may vary by location. Always confirm with McDonald’s official allergen guide.
+  </p>
+  </div>
+</section>
+
+<section id="chickfila" class="page">
+  <a href="#home" class="back-btn">← Back</a>
+
+<div class="card">
+  <h2>Chick-fil-A – Allergen Menu</h2>
+  <p><strong>Tracked Allergens:</strong> Peanuts, Wheat, Dairy, Soy, Sesame, Other Nuts, Eggs, Fish</p>
+
+  <style>
+    .table-wrap {
+      overflow-x: auto;
+      margin-bottom: 28px;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      min-width: 820px;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid #e5e7eb;
+      padding: 8px;
+      text-align: center;
+      white-space: nowrap;
+    }
+    th {
+      background: #2563eb;
+      color: white;
+      position: sticky;
+      top: 0;
+    }
+    td:first-child {
+      text-align: left;
+      font-weight: 500;
+    }
+    .note {
+      font-size: 0.85rem;
+      color: #475569;
+      margin-top: 12px;
+    }
+  </style>
+
+  <!-- ===== BREAKFAST ===== -->
+  <h3>Breakfast</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Chicken Biscuit</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Chicken Minis</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Egg White Grill</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Bacon, Egg & Cheese Biscuit</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Hash Browns</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== ENTREES ===== -->
+  <h3>Entrées</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Original Chicken Sandwich</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Spicy Chicken Sandwich</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Deluxe Sandwich</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Grilled Chicken Sandwich</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Chicken Nuggets</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Grilled Nuggets</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SIDES ===== -->
+  <h3>Sides</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Waffle Fries</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Mac & Cheese</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Fruit Cup</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== DESSERTS ===== -->
+  <h3>Desserts</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Chocolate Chunk Cookie</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>May Contain</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Brownie</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>May Contain</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Milkshake</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SAUCES & DRESSINGS ===== -->
+  <h3>Sauces & Dressings</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Chick-fil-A Sauce</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Polynesian Sauce</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Honey Mustard Sauce</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Barbecue Sauce</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Buffalo Sauce</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Sweet & Spicy Sriracha</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Garden Herb Ranch</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Avocado Lime Ranch Dressing</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Light Italian Dressing</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Zesty Apple Cider Vinaigrette</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <p class="note">
+    Chick-fil-A uses highly refined peanut oil (FDA-exempt from peanut allergen labeling).
+    Ingredients may change and cross-contact is possible.
+  </p>
+</div>
+
+</section>
+
+<section id="chipotle" class="page">
+  <a href="#home" class="back-btn">← Back</a>
+
+<div class="card">
+  <h2>Chipotle – Allergen Menu</h2>
+  <p><strong>Tracked Allergens:</strong> Peanuts, Wheat, Dairy, Soy, Sesame, Other Nuts, Eggs, Fish</p>
+
+  <style>
+    .table-wrap {
+      overflow-x: auto;
+      margin-bottom: 28px;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      min-width: 820px;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid #e5e7eb;
+      padding: 8px;
+      text-align: center;
+      white-space: nowrap;
+    }
+    th {
+      background: #2563eb;
+      color: white;
+      position: sticky;
+      top: 0;
+    }
+    td:first-child {
+      text-align: left;
+      font-weight: 500;
+    }
+    .note {
+      font-size: 0.85rem;
+      color: #475569;
+      margin-top: 12px;
+    }
+  </style>
+
+  <!-- ===== BASES ===== -->
+  <h3>Bases</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Flour Tortilla</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Crispy Corn Tortilla</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>White Rice</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Brown Rice</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Romaine Lettuce</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== PROTEINS ===== -->
+  <h3>Proteins</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Chicken</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Steak</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Barbacoa</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Carnitas</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Sofritas</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== BEANS ===== -->
+  <h3>Beans</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Black Beans</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Pinto Beans</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== TOPPINGS ===== -->
+  <h3>Toppings</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Fajita Veggies</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Fresh Tomato Salsa</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Roasted Chili-Corn Salsa</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Tomatillo Green Chili Salsa</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Tomatillo Red Chili Salsa</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== DAIRY & EXTRAS ===== -->
+  <h3>Dairy & Extras</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Sour Cream</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Cheese</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Guacamole</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Queso Blanco</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Romaine Lettuce</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <p class="note">
+    Chipotle does not use peanuts, tree nuts, eggs, or fish as ingredients.
+    Cross-contact is possible. Flour tortillas contain wheat and soy.
+  </p>
+</div>
+
+</section>
+
+<section id="starbucks" class="page">
+  <a href="#home" class="back-btn">← Back</a>
+
+<div class="card">
+  <h2>Starbucks – Allergen Menu</h2>
+  <p><strong>Tracked Allergens:</strong> Peanuts, Wheat, Dairy, Soy, Sesame, Other Nuts, Eggs, Fish</p>
+
+  <style>
+    .table-wrap {
+      overflow-x: auto;
+      margin-bottom: 28px;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      min-width: 860px;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid #e5e7eb;
+      padding: 8px;
+      text-align: center;
+      white-space: nowrap;
+    }
+    th {
+      background: #2563eb;
+      color: white;
+      position: sticky;
+      top: 0;
+    }
+    td:first-child {
+      text-align: left;
+      font-weight: 500;
+    }
+    .note {
+      font-size: 0.85rem;
+      color: #475569;
+      margin-top: 12px;
+    }
+  </style>
+
+  <!-- ===== BREWED & ESPRESSO DRINKS ===== -->
+  <h3>Brewed & Espresso Drinks (No Milk Added)</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Brewed Coffee</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Cold Brew</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Espresso / Americano</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Iced Coffee (classic syrup)</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== MILK OPTIONS ===== -->
+  <h3>Milk & Foam Options</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Whole / 2% / Nonfat Milk</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Heavy Cream</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Soy Milk</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Almond Milk</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td></tr>
+      <tr><td>Coconut Milk</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td></tr>
+      <tr><td>Oat Milk</td><td>No</td><td>May Contain</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SYRUPS & SAUCES ===== -->
+  <h3>Syrups & Sauces</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Vanilla / Sugar-Free Vanilla</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Caramel Syrup</td><td>No</td><td>No</td><td>May Contain</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Caramel Drizzle</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Mocha Sauce</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>White Chocolate Mocha</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== FOOD & BAKERY ===== -->
+  <h3>Food & Bakery Items</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Butter Croissant</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Chocolate Croissant</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Bacon Gouda Sandwich</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Egg White Bites</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Banana Nut Bread</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Cheese & Fruit Box</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>May Contain</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <p class="note">
+    Starbucks has a high risk of cross-contact due to shared equipment.
+    Milk alternatives and nut milks are used throughout stores.
+    Always notify your barista of severe allergies.
+  </p>
+</div>
+
+</section>
+
+<section id="subway" class="page">
+  <a href="#home" class="back-btn">← Back</a>
+
+<div class="card">
+  <h2>Subway – Allergen Menu</h2>
+  <p><strong>Tracked Allergens:</strong> Peanuts, Wheat, Dairy, Soy, Sesame, Other Nuts, Eggs, Fish</p>
+
+  <style>
+    .table-wrap {
+      overflow-x: auto;
+      margin-bottom: 28px;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      min-width: 860px;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid #e5e7eb;
+      padding: 8px;
+      text-align: center;
+      white-space: nowrap;
+    }
+    th {
+      background: #2563eb;
+      color: white;
+      position: sticky;
+      top: 0;
+    }
+    td:first-child {
+      text-align: left;
+      font-weight: 500;
+    }
+    .note {
+      font-size: 0.85rem;
+      color: #475569;
+      margin-top: 12px;
+    }
+  </style>
+
+  <!-- ===== BREADS ===== -->
+  <h3>Breads</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Italian / Hearty Italian</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>9-Grain Wheat</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Honey Oat</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Italian Herbs & Cheese</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Flatbread</td><td>No</td><td>Yes</td><td>May Contain</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Wrap (Spinach / Tomato Basil)</td><td>No</td><td>Yes</td><td>May Contain</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== PROTEINS ===== -->
+  <h3>Proteins</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Turkey Breast</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Ham</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Roast Beef</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Rotisserie-Style Chicken</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Chicken Teriyaki</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Tuna</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Egg Patty</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Meatballs</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== CHEESES ===== -->
+  <h3>Cheeses</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>American</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Cheddar</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Monterey Cheddar</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Provolone</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== VEGETABLES ===== -->
+  <h3>Vegetables</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Lettuce</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Tomatoes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Onions</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Green Peppers</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Spinach</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SAUCES & DRESSINGS ===== -->
+  <h3>Sauces & Dressings</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Mayonnaise</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Chipotle Southwest</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Honey Mustard</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Sweet Onion Teriyaki</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Ranch</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Oil & Vinegar</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <p class="note">
+    Subway breads contain wheat and soy. Sesame seeds are present on select breads.
+    High cross-contact risk due to shared prep surfaces.
+  </p>
+</div>
+
+</section>
+
+<section id="canes" class="page">
+  <a href="#home" class="back-btn">← Back</a>
+
+<div class="card">
+  <h2>Raising Cane’s – Allergen Menu</h2>
+  <p><strong>Tracked Allergens:</strong> Peanuts, Wheat, Dairy, Soy, Sesame, Other Nuts, Eggs, Fish</p>
+
+  <style>
+    .table-wrap {
+      overflow-x: auto;
+      margin-bottom: 28px;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      min-width: 760px;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid #e5e7eb;
+      padding: 8px;
+      text-align: center;
+      white-space: nowrap;
+    }
+    th {
+      background: #2563eb;
+      color: white;
+      position: sticky;
+      top: 0;
+    }
+    td:first-child {
+      text-align: left;
+      font-weight: 500;
+    }
+    .note {
+      font-size: 0.85rem;
+      color: #475569;
+      margin-top: 12px;
+    }
+  </style>
+
+  <!-- ===== CHICKEN ===== -->
+  <h3>Chicken</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Chicken Fingers</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SIDES ===== -->
+  <h3>Sides</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Crinkle-Cut Fries</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Texas Toast</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Coleslaw</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SAUCES ===== -->
+  <h3>Sauces</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Cane’s Sauce</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td>
+  </div>
+</section>
+
+<section id="panera" class="page">
+  <a href="#home" class="back-btn">← Back</a>
+
+<div class="card">
+  <h2>Panera Bread – Allergen Menu</h2>
+  <p><strong>Tracked Allergens:</strong> Peanuts, Wheat, Dairy, Soy, Sesame, Other Nuts, Eggs, Fish</p>
+
+  <style>
+    .table-wrap {
+      overflow-x: auto;
+      margin-bottom: 28px;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      min-width: 900px;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid #e5e7eb;
+      padding: 8px;
+      text-align: center;
+      white-space: nowrap;
+    }
+    th {
+      background: #2563eb;
+      color: white;
+      position: sticky;
+      top: 0;
+    }
+    td:first-child {
+      text-align: left;
+      font-weight: 500;
+    }
+    .note {
+      font-size: 0.85rem;
+      color: #475569;
+      margin-top: 12px;
+    }
+  </style>
+
+  <!-- ===== BREADS & BAKERY ===== -->
+  <h3>Breads & Bakery</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Baguette</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Country Rustic Sourdough</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Ciabatta</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Chocolate Croissant</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>May Contain</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Cinnamon Crunch Bagel</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>May Contain</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Blueberry Muffin</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>May Contain</td><td>Yes</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== BREAKFAST ===== -->
+  <h3>Breakfast</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Bacon, Egg & Cheese on Brioche</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Sausage, Egg & Cheese</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Steel Cut Oatmeal (Plain)</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Greek Yogurt Parfait</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SOUPS ===== -->
+  <h3>Soups</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Broccoli Cheddar Soup</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Chicken Noodle Soup</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Tomato Soup</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>French Onion Soup</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SALADS ===== -->
+  <h3>Salads</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Caesar Salad</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Fuji Apple Chicken Salad</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td></tr>
+      <tr><td>Greek Salad</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SANDWICHES ===== -->
+  <h3>Sandwiches</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Grilled Cheese</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Turkey & Avocado BLT</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Tuna Salad Sandwich</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== DRESSINGS & SPREADS ===== -->
+  <h3>Dressings & Spreads</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Caesar Dressing</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Balsamic Vinaigrette</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Fuji Apple Dressing</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <p class="note">
+    Panera kitchens handle wheat, dairy, soy, eggs, nuts, and fish daily.
+    Cross-contact risk is high, especially for bakery and salads.
+    Ingredients vary by location and season.
+  </p>
+</div>
+
+</section>
+
+<section id="tacobell" class="page">
+  <a href="#home" class="back-btn">← Back</a>
+
+<div class="card">
+  <h2>Taco Bell – Allergen Menu</h2>
+  <p><strong>Tracked Allergens:</strong> Peanuts, Wheat, Dairy, Soy, Sesame, Other Nuts, Eggs, Fish</p>
+
+  <style>
+    .table-wrap {
+      overflow-x: auto;
+      margin-bottom: 28px;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      min-width: 900px;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid #e5e7eb;
+      padding: 8px;
+      text-align: center;
+      white-space: nowrap;
+    }
+    th {
+      background: #2563eb;
+      color: white;
+      position: sticky;
+      top: 0;
+    }
+    td:first-child {
+      text-align: left;
+      font-weight: 500;
+    }
+    .note {
+      font-size: 0.85rem;
+      color: #475569;
+      margin-top: 12px;
+    }
+  </style>
+
+  <!-- ===== TACOS ===== -->
+  <h3>Tacos</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Crunchy Taco</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Soft Taco (Flour)</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Soft Taco (Corn)</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Doritos® Locos Taco</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== BURRITOS ===== -->
+  <h3>Burritos</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Bean Burrito</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Beefy 5-Layer Burrito</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Chicken Burrito</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Grilled Cheese Burrito</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SPECIALTIES ===== -->
+  <h3>Specialties</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Quesadilla (Chicken / Cheese)</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Crunchwrap Supreme</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Mexican Pizza</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Cheesy Gordita Crunch</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== BREAKFAST ===== -->
+  <h3>Breakfast</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Breakfast Crunchwrap</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Breakfast Burrito</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Hash Browns</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SIDES & SAUCES ===== -->
+  <h3>Sides & Sauces</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Nacho Cheese Sauce</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Sour Cream</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Chipotle Sauce</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Red Sauce</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Fire / Hot / Mild Sauce</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <p class="note">
+    Taco Bell kitchens handle wheat, dairy, soy, eggs, and fish daily.
+    Flour tortillas and seasoned beef contain wheat.
+    Cross-contact risk is high across all menu items.
+  </p>
+</div>
+
+</section>
+
+<section id="wendys" class="page">
+  <a href="#home" class="back-btn">← Back</a>
+
+<div class="card">
+  <h2>Wendy’s – Allergen Menu</h2>
+  <p><strong>Tracked Allergens:</strong> Peanuts, Wheat, Dairy, Soy, Sesame, Other Nuts, Eggs, Fish</p>
+
+  <style>
+    .table-wrap {
+      overflow-x: auto;
+      margin-bottom: 28px;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      min-width: 900px;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid #e5e7eb;
+      padding: 8px;
+      text-align: center;
+      white-space: nowrap;
+    }
+    th {
+      background: #2563eb;
+      color: white;
+      position: sticky;
+      top: 0;
+    }
+    td:first-child {
+      text-align: left;
+      font-weight: 500;
+    }
+    .note {
+      font-size: 0.85rem;
+      color: #475569;
+      margin-top: 12px;
+    }
+  </style>
+
+  <!-- ===== BURGERS & SANDWICHES ===== -->
+  <h3>Burgers & Sandwiches</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Dave’s Single</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Baconator</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Spicy Chicken Sandwich</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Asiago Ranch Chicken Club</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Grilled Chicken Sandwich</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Filet-O-Fish Style (if available)</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>Yes</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== CHICKEN ITEMS ===== -->
+  <h3>Chicken</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Chicken Nuggets</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Spicy Chicken Nuggets</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Grilled Chicken Wrap</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SALADS ===== -->
+  <h3>Salads</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Caesar Salad</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Southwest Avocado Chicken Salad</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Garden Side Salad</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SIDES ===== -->
+  <h3>Sides</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>French Fries</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Baked Potato (Plain)</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Chili</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SAUCES & DRESSINGS ===== -->
+  <h3>Sauces & Dressings</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Ranch Dressing</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Caesar Dressing</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>BBQ Sauce</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Sriracha Sauce</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== DRINKS ===== -->
+  <h3>Drinks</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Fountain Drinks</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Tea / Lemonade</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Chocolate Frosty</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <p class="note">
+    Wendy’s kitchens handle wheat, dairy, soy, eggs, and fish daily.
+    Cross-contact risk is significant in fries and sandwich prep areas.
+    Always notify staff of severe allergies.
+  </p>
+</div>
+
+</section>
+
+<section id="burgerking" class="page">
+  <a href="#home" class="back-btn">← Back</a>
+  <div class="card">
+    <h2>Burger King – Allergen Menu</h2>
+    <p>Add Burger King allergen info here.</p>
+  </div>
+</section>
+
+<section id="kfc" class="page">
+  <a href="#home" class="back-btn">← Back</a>
+
+<div class="card">
+  <h2>KFC – Allergen Menu</h2>
+  <p><strong>Tracked Allergens:</strong> Peanuts, Wheat, Dairy, Soy, Sesame, Other Nuts, Eggs, Fish</p>
+
+  <style>
+    .table-wrap {
+      overflow-x: auto;
+      margin-bottom: 28px;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      min-width: 900px;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid #e5e7eb;
+      padding: 8px;
+      text-align: center;
+      white-space: nowrap;
+    }
+    th {
+      background: #2563eb;
+      color: white;
+      position: sticky;
+      top: 0;
+    }
+    td:first-child {
+      text-align: left;
+      font-weight: 500;
+    }
+    .note {
+      font-size: 0.85rem;
+      color: #475569;
+      margin-top: 12px;
+    }
+  </style>
+
+  <!-- ===== CHICKEN ===== -->
+  <h3>Chicken</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Original Recipe Chicken (Piece)</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Extra Crispy Chicken (Piece)</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Popcorn Nuggets</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Grilled Chicken (Piece)</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SANDWICHES ===== -->
+  <h3>Sandwiches & Wraps</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Chicken Sandwich (Original / Spicy)</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Chicken Little Sandwich</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SIDES ===== -->
+  <h3>Sides</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Mashed Potatoes w/ Gravy</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Mac & Cheese</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Green Beans</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Cole Slaw</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Biscuits</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Potato Wedges</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== SAUCES & DRESSINGS ===== -->
+  <h3>Sauces & Dressings</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Honey BBQ Sauce</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Buffalo Sauce</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Ranch Dressing</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Buttermilk Ranch (Dipping)</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== DRINKS ===== -->
+  <h3>Drinks</h3>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Item</th><th>Peanuts</th><th>Wheat</th><th>Dairy</th><th>Soy</th><th>Sesame</th><th>Other Nuts</th><th>Eggs</th><th>Fish</th>
+      </tr>
+      <tr><td>Soda / Tea / Lemonade</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Milkshakes</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+    </table>
+  </div>
+
+  <p class="note">
+    KFC kitchens handle wheat, dairy, soy, eggs, and fish daily.  
+    Cross-contact risk is high, especially for fried items, sauces, and biscuits.  
+    Always notify staff of severe allergies.
+  </p>
+</div>
+
+</section>
+
+
+
+<footer>
+  Add to Home Screen on iPhone to use like an app
+</footer>
+
+<script>
+function filterRestaurants() {
+  const q = document.getElementById('search').value.toLowerCase();
+  document.querySelectorAll('.restaurant-btn').forEach(btn => {
+    btn.style.display = btn.textContent.toLowerCase().includes(q) ? 'block' : 'none';
+  });
+}
+</script>
+
+</body>
+</html>
+
